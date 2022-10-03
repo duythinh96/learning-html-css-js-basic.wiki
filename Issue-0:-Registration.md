@@ -1,4 +1,3 @@
-# Issue 0: Registration
 _We do not own your code, but will deploy it on our website._
 _If you take this step, you agree to let us deploy your code to our website_
 
