@@ -4,7 +4,7 @@ _If you take this step, you agree to let us deploy your code to our website_
 
 Please do follow step to Registration
 1. Clone this repo `https://github.com/nogaun/learning-html-css-js-basic.git`
-2. Checkout new branch with name: `yourusername/issue_0` -> `git checkout -B yourusername/issue_0`
+2. Checkout new branch with name: `yourusername/issue_0` -> `git checkout -b yourusername/issue_0`
 3. Create your folder with name `yourusername` in `public` folder
 4. *(not do this now) From issue_1 you will create folder with name `issue_{issue_name}` in `yourusername` folder in step 3: (you can copy template folder)
 ```
