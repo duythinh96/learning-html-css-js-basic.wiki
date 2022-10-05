@@ -84,7 +84,7 @@ issue_1/
 
 3. import reset.css into style.css
 ```
-@import "css/reset.css";
+@import "assets/css/reset.css";
 ```
 
 4. Commit and Create Pull Request `#yourusername/issue_1: Structure, Template, Reset file`
