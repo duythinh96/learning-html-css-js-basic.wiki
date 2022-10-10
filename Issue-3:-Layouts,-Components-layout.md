@@ -1,0 +1,11 @@
+- copy folder issue_2 to issue_3
+- layout for all components in issue_2 you created:
+    - header
+    - menu
+    - content
+    - side list
+    - footer
+    - ...
+
+- create PR issue_3 for any question and review
+- good luck
